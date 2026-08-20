@@ -1,0 +1,13 @@
+record_id,coastal_zone,observation_date,shoreline_change_m_year,shoreline_change_trend_score,tide_range_m,storm_exposure_score,wave_energy_score,satellite_change_confidence_score,beach_width_m,sediment_supply_score,sea_level_anomaly_mm,rainfall_30d_mm,infrastructure_exposure_score,road_distance_m,building_density_score,dune_protection_score,revetment_condition_score,monitoring_coverage_score,review_status
+CE001,NORTH-01,2026-06-01,-0.42,32,1.8,35,38,92,72,68,3,86,28,410,25,78,82,94,Monitor
+CE002,NORTH-01,2026-07-01,-0.78,46,2.0,48,51,91,61,61,7,104,36,350,31,70,76,94,Monitor
+CE003,NORTH-01,2026-08-01,-1.34,67,2.1,64,66,94,44,48,11,128,49,280,42,54,61,92,Review
+CE004,EAST-02,2026-06-05,-0.31,25,1.5,29,32,88,86,75,2,72,18,620,18,88,91,90,Monitor
+CE005,EAST-02,2026-07-05,-0.52,38,1.7,41,45,90,78,69,5,95,25,560,23,83,87,90,Monitor
+CE006,EAST-02,2026-08-05,-0.93,54,1.9,57,58,91,67,55,9,121,34,500,29,72,79,89,Review
+CE007,SOUTH-03,2026-06-10,-1.12,61,2.4,68,72,86,48,42,10,155,62,190,55,41,48,84,Review
+CE008,SOUTH-03,2026-07-10,-1.76,78,2.6,77,81,89,34,31,16,188,76,140,68,30,39,86,High Review
+CE009,SOUTH-03,2026-08-10,-2.18,91,2.8,88,89,93,24,24,22,214,85,105,74,22,31,91,High Review
+CE010,WEST-04,2026-06-15,-0.66,42,1.9,45,48,84,63,58,6,99,40,390,35,64,70,82,Monitor
+CE011,WEST-04,2026-07-15,-1.02,57,2.1,59,61,87,51,46,12,142,53,310,44,51,57,83,Review
+CE012,WEST-04,2026-08-15,-1.48,72,2.3,71,74,90,39,37,18,171,67,240,53,38,46,87,High Review
